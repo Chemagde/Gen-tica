@@ -1,0 +1,2 @@
+# Gen-tica
+Alfa genome 
